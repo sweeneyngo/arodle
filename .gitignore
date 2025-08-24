@@ -1,0 +1,23 @@
+.vscode/
+node_modules/
+dist/
+.pytest_cache/
+
+# Deal with environment files
+.env
+.env.*
+
+# We'll allow an example .env file which can be copied
+!.env.example
+
+# Coverage directory used by testing tools
+coverage
+
+arodle.db*
+arodle*.db*
+
+# debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
